@@ -37,14 +37,6 @@ journal: "Natural Hazards Review"
   </div>
 </section>
 
-
-<div style="background-color: #9ad39f; border-left: 6px solid #07ff13; padding: 15px 20px; border-radius: 4px; margin-bottom: 30px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
-  <h2 style="margin-top: 0; color: #00440b; display: flex; align-items: center;"><span style="font-size: 1.5em; margin-right: 10px;">📰</span> In press</h2>
-  <p style="margin-bottom: 0; color: #001a0a;">
-  Please note that the paper has been <span style="color:red"><b>accepted</b></span> and is currently <span style="color:red"><b>in press</b></span>.
-</p>
-</div>
-
 Post-disaster debris management is often treated as an engineering problem: estimate the volume, locate temporary sites, schedule collection, and route trucks. Yet cleanup outcomes also depend on thousands of household-level decisions made under urgency, uncertainty, and uneven access to services.
 
 Our research, **“Uncovering Community Debris Disposal Behaviors During Post-Disaster Recovery: A Case Study of Illegal Dumping After Hurricane Ian,”** reframes those decisions as a staged behavioral process. It combines a Knowledge–Attitudes–Practices (KAP) framework, survey evidence from communities affected by Hurricane Ian, and a county-level **Illegal Debris Disposal Tendency Index (IDDTI)** for planning and screening.
@@ -288,12 +280,14 @@ That distinction gives emergency managers a more useful question than “Why did
 
 ### Research manuscript
 
-**Mohammad Movahedi, Navid Nickdoost, and Juyeong Choi.** “Uncovering Community Debris Disposal Behaviors During Post-Disaster Recovery: A Case Study of Illegal Dumping After Hurricane Ian.” manuscript has been accepted and is currently in press.
+This research was published in the [Natural Hazards Review](https://ascelibrary.org/doi/10.1061/NHREFO.NHENG-2896).
+
 
 <pre class="llmp-bibtex"><code>@article{Movahedi2026NHR,
     author = {Movahedi, Mohammad and Nickdoost, Navid and Choi, Juyeong},
     journal = {Natural Hazards Review},
     publisher = {American Society of Civil Engineers},
+    doi = {https://doi.org/10.1061/NHREFO.NHENG-2896},
     title = {{Uncovering Community Debris Disposal Behaviors During Post-Disaster Recovery: A Case Study of Illegal Dumping After Hurricane Ian}},
     year = {2026}
 }</code></pre>
